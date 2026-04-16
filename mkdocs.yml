@@ -1,6 +1,10 @@
 site_name: Intelligent Textbook - Digital System Design
 site_description: AI-assisted interactive textbook for EE 2301 - Introduction to Digital System Design
 site_author: University of Minnesota - Twin Cities
+copyright: >
+  Created by Natol Dinka &mdash; University of Minnesota &ndash; Twin Cities<br>
+  Copyright &copy; 2024&ndash;2026 Natol Dinka.
+  Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
 
 theme:
   name: material
