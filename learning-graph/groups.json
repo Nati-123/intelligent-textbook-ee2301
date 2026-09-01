@@ -1,0 +1,142 @@
+{
+  "FOUND": {
+    "classifierName": "Foundation Concepts",
+    "color": "LightCoral",
+    "font": {
+      "color": "white"
+    }
+  },
+  "NUMSYS": {
+    "classifierName": "Number Systems",
+    "color": "PeachPuff",
+    "font": {
+      "color": "black"
+    }
+  },
+  "CONV": {
+    "classifierName": "Number Conversions",
+    "color": "LightYellow",
+    "font": {
+      "color": "black"
+    }
+  },
+  "ARITH": {
+    "classifierName": "Binary Arithmetic",
+    "color": "PaleGreen",
+    "font": {
+      "color": "black"
+    }
+  },
+  "BOOLF": {
+    "classifierName": "Boolean Fundamentals",
+    "color": "PowderBlue",
+    "font": {
+      "color": "black"
+    }
+  },
+  "GATES": {
+    "classifierName": "Logic Gates",
+    "color": "Thistle",
+    "font": {
+      "color": "black"
+    }
+  },
+  "THEOR": {
+    "classifierName": "Boolean Theorems",
+    "color": "LightSteelBlue",
+    "font": {
+      "color": "black"
+    }
+  },
+  "FORMS": {
+    "classifierName": "Boolean Forms",
+    "color": "Lavender",
+    "font": {
+      "color": "black"
+    }
+  },
+  "COMB": {
+    "classifierName": "Combinational Circuits",
+    "color": "MistyRose",
+    "font": {
+      "color": "black"
+    }
+  },
+  "ACIR": {
+    "classifierName": "Arithmetic Circuits",
+    "color": "Honeydew",
+    "font": {
+      "color": "black"
+    }
+  },
+  "CANON": {
+    "classifierName": "Canonical Forms",
+    "color": "LavenderBlush",
+    "font": {
+      "color": "black"
+    }
+  },
+  "KMAP": {
+    "classifierName": "Karnaugh Maps",
+    "color": "Aquamarine",
+    "font": {
+      "color": "black"
+    }
+  },
+  "QM": {
+    "classifierName": "Quine-McCluskey Method",
+    "color": "Wheat",
+    "font": {
+      "color": "black"
+    }
+  },
+  "MLEV": {
+    "classifierName": "Multi-Level Circuits",
+    "color": "Khaki",
+    "font": {
+      "color": "black"
+    }
+  },
+  "CMOD": {
+    "classifierName": "Combinational Modules",
+    "color": "LightSalmon",
+    "font": {
+      "color": "black"
+    }
+  },
+  "SEQF": {
+    "classifierName": "Sequential Fundamentals",
+    "color": "LightCyan",
+    "font": {
+      "color": "black"
+    }
+  },
+  "SEQD": {
+    "classifierName": "Sequential Design",
+    "color": "Plum",
+    "font": {
+      "color": "white"
+    }
+  },
+  "PLD": {
+    "classifierName": "Programmable Logic",
+    "color": "Tan",
+    "font": {
+      "color": "black"
+    }
+  },
+  "VHDL": {
+    "classifierName": "VHDL",
+    "color": "LightSkyBlue",
+    "font": {
+      "color": "black"
+    }
+  },
+  "SYSI": {
+    "classifierName": "System Integration",
+    "color": "Gold",
+    "font": {
+      "color": "black"
+    }
+  }
+}
