@@ -3,7 +3,7 @@
     "classifierName": "Foundation Concepts",
     "color": "LightCoral",
     "font": {
-      "color": "black"
+      "color": "white"
     }
   },
   "NUMSYS": {
@@ -79,6 +79,62 @@
   "KMAP": {
     "classifierName": "Karnaugh Maps",
     "color": "Aquamarine",
+    "font": {
+      "color": "black"
+    }
+  },
+  "QM": {
+    "classifierName": "Quine-McCluskey Method",
+    "color": "Wheat",
+    "font": {
+      "color": "black"
+    }
+  },
+  "MLEV": {
+    "classifierName": "Multi-Level Circuits",
+    "color": "Khaki",
+    "font": {
+      "color": "black"
+    }
+  },
+  "CMOD": {
+    "classifierName": "Combinational Modules",
+    "color": "LightSalmon",
+    "font": {
+      "color": "black"
+    }
+  },
+  "SEQF": {
+    "classifierName": "Sequential Fundamentals",
+    "color": "LightCyan",
+    "font": {
+      "color": "black"
+    }
+  },
+  "SEQD": {
+    "classifierName": "Sequential Design",
+    "color": "Plum",
+    "font": {
+      "color": "white"
+    }
+  },
+  "PLD": {
+    "classifierName": "Programmable Logic",
+    "color": "Tan",
+    "font": {
+      "color": "black"
+    }
+  },
+  "VHDL": {
+    "classifierName": "VHDL",
+    "color": "LightSkyBlue",
+    "font": {
+      "color": "black"
+    }
+  },
+  "SYSI": {
+    "classifierName": "System Integration",
+    "color": "Gold",
     "font": {
       "color": "black"
     }

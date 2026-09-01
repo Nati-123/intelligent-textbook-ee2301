@@ -2,6 +2,8 @@
 
 # Learning Graph for Digital System Design
 
+[View the Learning Graph](../sims/graph-viewer/main.html){ .md-button .md-button--primary }
+
 This section contains the learning graph for this textbook. A learning graph is
 a graph of concepts used in this textbook. Each concept is represented by a
 node in a network graph. Concepts are connected by directed edges that indicate
@@ -37,6 +39,10 @@ format is a [JSON file](learning-graph.json) that uses the vis-network JavaScrip
 elements with edges containing `from` and `to` properties. This makes it easy for you to view and edit the learning
 graph using an editor built with the vis-network tools.
 
+The [Learning Graph Viewer](../sims/graph-viewer/index.md) turns this data into a fully
+interactive graph with search, category filtering, and a node detail panel that links
+each concept to its unit, glossary entry, quiz, and related MicroSims.
+
 ## Analysis & Documentation
 
 ### Course Description Quality Assessment
@@ -69,10 +75,10 @@ It uses graph algorithms to look for specific quality patterns in the graph.
 
 In order to see patterns in the learning graph, it is useful to assign colors
 to each concept based on the concept type. We use generative AI to
-create about a dozen categories for our concepts and then place each concept
+create 20 categories for our concepts and then place each concept
 into a single primary classifier.
 
-- A concept classifier taxonomy with 12 categories
+- A concept classifier taxonomy with 20 categories
 - Category organization - foundational elements first, advanced K-map concepts last
 - Balanced categories (4% - 20% each)
 - All categories under 30% threshold

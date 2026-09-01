@@ -1,0 +1,22 @@
+{
+  "FOUND": "LightCoral",
+  "NUMSYS": "PeachPuff",
+  "CONV": "LightYellow",
+  "ARITH": "PaleGreen",
+  "BOOLF": "PowderBlue",
+  "GATES": "Thistle",
+  "THEOR": "LightSteelBlue",
+  "FORMS": "Lavender",
+  "COMB": "MistyRose",
+  "ACIR": "Honeydew",
+  "CANON": "LavenderBlush",
+  "KMAP": "Aquamarine",
+  "QM": "Wheat",
+  "MLEV": "Khaki",
+  "CMOD": "LightSalmon",
+  "SEQF": "LightCyan",
+  "SEQD": "Plum",
+  "PLD": "Tan",
+  "VHDL": "LightSkyBlue",
+  "SYSI": "Gold"
+}

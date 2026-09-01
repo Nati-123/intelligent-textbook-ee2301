@@ -14,6 +14,7 @@ Interactive educational simulations for learning digital system design.
 | MicroSim | Bloom Level | Description |
 |----------|-------------|-------------|
 | [Course Structure Tree](course-structure-tree/index.md) | L2 Understand | Interactive tree diagram of the textbook hierarchy |
+| [Learning Graph Viewer](graph-viewer/index.md) | L4 Analyze | Explore all 410 course concepts, prerequisites, and dependents in an interactive network graph |
 
 ## Unit 1: Number Systems
 
